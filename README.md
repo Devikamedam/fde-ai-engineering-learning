@@ -36,11 +36,11 @@ The roadmap and reference folders will be populated as their documentation is pr
 
 ## Course Topics
 
-| Day   | Topic                 | Documentation                                      |
-| ----- | --------------------- | -------------------------------------------------- |
-| Day 1 | FDE Course Roadmap    | To be documented                                   |
-| Day 2 | FDE Course Roadmap    | To be documented                                   |
-| Day 3 | AI & LLM Fundamentals | [View Notes](day-03-ai-llm-fundamentals/README.md) |
+| Day   | Topic                 | Detailed Documentation                             | Quick Revision                                            |
+| ----- | --------------------- | -------------------------------------------------- | --------------------------------------------------------- |
+| Day 1 | FDE Course Roadmap    | To be documented                                   | —                                                         |
+| Day 2 | FDE Course Roadmap    | To be documented                                   | —                                                         |
+| Day 3 | AI & LLM Fundamentals | [View Notes](day-03-ai-llm-fundamentals/README.md) | [Quick Revision](revision-notes/day-03-quick-revision.md) |
 
 ## Day 3 — AI & LLM Fundamentals
 
